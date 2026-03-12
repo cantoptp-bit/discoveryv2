@@ -1,0 +1,5 @@
+{
+  "name": "Server Discovery",
+  "description": "A Discord-inspired server discovery page with popular and featured communities.",
+  "requestFramePermissions": []
+}
